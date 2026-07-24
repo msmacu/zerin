@@ -1,0 +1,36 @@
+#include <winver.h>
+
+// Icon
+1 ICON "zerin_stub.ico"
+
+// Version Info
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION    10,0,22621,1
+PRODUCTVERSION 10,0,22621,1
+FILEFLAGSMASK  VS_FFI_FILEFLAGSMASK
+FILEFLAGS      0
+FILEOS         VOS_NT_WINDOWS32
+FILETYPE       VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName",      "Microsoft Corporation"
+            VALUE "FileDescription",  "Windows Settings Helper"
+            VALUE "FileVersion",      "10.0.22621.1"
+            VALUE "InternalName",     "SettingsHelper"
+            VALUE "LegalCopyright",   "\251 Microsoft Corporation. All rights reserved."
+            VALUE "OriginalFilename", "SettingsHelper.exe"
+            VALUE "ProductName",      "Microsoft\256 Windows\256 Operating System"
+            VALUE "ProductVersion",   "10.0.22621.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
+
+// Manifest
+1 24 "zerin_stub.manifest"

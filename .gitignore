@@ -1,0 +1,5 @@
+target/
+.DS_Store
+zerin_jwt_secret.txt
+zerin_operator_pass.txt
+*.log
